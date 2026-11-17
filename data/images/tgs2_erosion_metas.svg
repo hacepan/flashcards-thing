@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="ahk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff" stroke="#e4e4e7" stroke-width="1" rx="8"/>
+  <text x="20" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#000000">Arquetipo: Erosión de metas</text>
+  <rect x="265.0" y="68.0" width="70.0" height="34" rx="17" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="300" y="89.9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#000000" text-anchor="middle">Meta</text>
+  <rect x="263.5" y="208.0" width="73.0" height="34" rx="17" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+  <text x="300" y="229.9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Brecha</text>
+  <rect x="431.0" y="129.0" width="127.9" height="52" rx="10" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="495" y="150.9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#000000" text-anchor="middle">Presión para</text>
+  <text x="495" y="168.9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#000000" text-anchor="middle">bajar la meta</text>
+  <rect x="36.0" y="124.0" width="127.9" height="52" rx="10" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="100" y="145.9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#000000" text-anchor="middle">Acciones para</text>
+  <text x="100" y="163.9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#000000" text-anchor="middle">mejorar</text>
+  <rect x="59.3" y="298.0" width="151.4" height="34" rx="17" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="135" y="319.9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#000000" text-anchor="middle">Situación actual</text>
+  <path d="M 296.3 106.8 Q 289.8 154.0 296.0 201.2" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="280.1" cy="183.4" r="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="280.1" y="188.4" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#7c3aed" text-anchor="middle">+</text>
+  <path d="M 341.4 224.9 Q 402.2 220.3 453.1 187.9" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="438.7" cy="212.2" r="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="438.7" y="217.2" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#7c3aed" text-anchor="middle">+</text>
+  <path d="M 456.3 124.2 Q 404.3 90.0 341.8 85.1" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="368.8" cy="74.4" r="9" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="368.8" y="79.4" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#dc2626" text-anchor="middle">−</text>
+  <path d="M 274.9 203.1 Q 227.6 166.3 170.8 154.8" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="197.1" cy="147.0" r="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="197.1" y="152.0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#7c3aed" text-anchor="middle">+</text>
+  <path d="M 95.7 180.9 Q 91.5 239.6 120.0 291.3" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="102.0" cy="286.9" r="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="102.0" y="291.9" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#7c3aed" text-anchor="middle">+</text>
+  <g transform="translate(99.7 237.8) rotate(77.6)"><rect x="-27" y="-9" width="54" height="18" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="0" y="4" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.5" fill="#000000" text-anchor="middle">DEMORA</text></g>
+  <path d="M 215.7 294.1 Q 250.8 277.6 279.2 248.9" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="276.8" cy="270.4" r="9" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="276.8" y="275.4" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#dc2626" text-anchor="middle">−</text>
+  <g stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M 185 226 L 177 240 L 193 240 Z" fill="#000000"/><line x1="161" y1="225" x2="209" y2="225"/><rect x="159" y="214" width="11" height="11" fill="#ffffff"/><rect x="200" y="214" width="11" height="11" fill="#ffffff"/></g>
+  <text x="185" y="262" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#71717a" text-anchor="middle">B1</text>
+  <g stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M 375 156 L 367 170 L 383 170 Z" fill="#000000"/><line x1="351" y1="155" x2="399" y2="155"/><rect x="349" y="144" width="11" height="11" fill="#ffffff"/><rect x="390" y="144" width="11" height="11" fill="#ffffff"/></g>
+  <text x="375" y="192" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#71717a" text-anchor="middle">B2</text>
+  <text x="380" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#71717a" text-anchor="start">B1: mejorar la realidad (lento)</text>
+  <text x="380" y="318" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#71717a" text-anchor="start">B2: bajar la vara (rápido)</text>
+  <text x="300" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#7c3aed" text-anchor="middle">Apalancamiento: sostener la meta y fortalecer las acciones de fondo</text>
+</svg>

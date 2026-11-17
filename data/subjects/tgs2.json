@@ -18,21 +18,24 @@
       "concept": "Realimentación reforzadora",
       "definition": "Proceso de crecimiento acelerado que amplifica el comportamiento del sistema siempre en la misma dirección.",
       "tags": ["Elementos Básicos", "Sesión 9"],
-      "hint": "Círculo virtuoso (beneficioso) o círculo vicioso (perjudicial)"
+      "hint": "Círculo virtuoso (beneficioso) o círculo vicioso (perjudicial)",
+      "image": "images/tgs2_reforzadora.svg"
     },
     {
       "id": "3",
       "concept": "Realimentación compensadora",
       "definition": "Proceso estabilizador que tiende a nivelar el sistema y reducir la brecha entre la situación actual y una meta deseada.",
       "tags": ["Elementos Básicos", "Sesión 9"],
-      "hint": "Icono de balanza en los diagramas"
+      "hint": "Icono de balanza en los diagramas",
+      "image": "images/tgs2_compensadora.svg"
     },
     {
       "id": "4",
       "concept": "Demora",
       "definition": "Intervalo de tiempo en el que la influencia de una variable sobre otra tarda en hacerse evidente.",
       "tags": ["Elementos Básicos", "Sesión 9"],
-      "hint": "Genera impaciencia y oscilaciones; no es generada por una variable"
+      "hint": "Genera impaciencia y oscilaciones; no es generada por una variable",
+      "image": "images/tgs2_demora.svg"
     },
     {
       "id": "5",
@@ -46,7 +49,8 @@
       "concept": "Diagramas de Forrester",
       "definition": "Representación gráfica cualitativa basada en una interpretación hidrodinámica del sistema que sirve de base para simulaciones matemáticas.",
       "tags": ["Modelado", "Sesión 9"],
-      "hint": "Niveles, flujos y variables auxiliares (ej. Vensim, InsightMaker)"
+      "hint": "Niveles, flujos y variables auxiliares (ej. Vensim, InsightMaker)",
+      "image": "images/tgs2_forrester.svg"
     },
     {
       "id": "7",
@@ -60,7 +64,8 @@
       "concept": "Arquetipo Límites del Crecimiento: Composición",
       "definition": "Un proceso reforzador (espiral de éxito) choca con un proceso compensador (freno) activado por una condición limitativa.",
       "tags": ["Arquetipos", "Sesión 9"],
-      "hint": "Reacción usual errónea: presionar más el proceso reforzador"
+      "hint": "Reacción usual errónea: presionar más el proceso reforzador",
+      "image": "images/tgs2_limites_crecimiento.svg"
     },
     {
       "id": "9",
@@ -74,7 +79,8 @@
       "concept": "Arquetipo Desplazamiento de la Carga: Composición",
       "definition": "Dos procesos compensadores (solución sintomática y solución fundamental) más un proceso reforzador (efecto lateral) que atrofia la solución de fondo.",
       "tags": ["Arquetipos", "Sesión 11"],
-      "hint": "Alivio rápido hoy, crisis periódicas mañana"
+      "hint": "Alivio rápido hoy, crisis periódicas mañana",
+      "image": "images/tgs2_desplazamiento_carga.svg"
     },
     {
       "id": "11",
@@ -88,7 +94,8 @@
       "concept": "Arquetipo Erosión de Metas: Composición",
       "definition": "Variante del desplazamiento de la carga donde la solución sintomática consiste en bajar los estándares de calidad o flexibilizar los objetivos originales.",
       "tags": ["Arquetipos", "Sesión 11"],
-      "hint": "Se cierra la brecha bajando la vara en lugar de mejorar la realidad"
+      "hint": "Se cierra la brecha bajando la vara en lugar de mejorar la realidad",
+      "image": "images/tgs2_erosion_metas.svg"
     },
     {
       "id": "13",
