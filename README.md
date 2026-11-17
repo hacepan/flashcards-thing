@@ -100,7 +100,9 @@ npm run preview   # prueba local con el entorno de Cloudflare (http://localhost:
 npm run deploy    # genera y publica en Cloudflare
 ```
 
-En la versión estática no están disponibles la API de administración ni la exportación `.db`; las estrellas se guardan en el navegador de cada usuario. Para actualizar el contenido, edita los JSON y vuelve a ejecutar `npm run deploy`.
+En la versión estática no están disponibles la API de administración ni la exportación `.db`; las estrellas se guardan en el navegador de cada usuario. Para actualizar el contenido, edita los JSON y haz push a `main`: GitHub Actions (`.github/workflows/deploy.yml`) genera y publica el sitio automáticamente. También puede ejecutarse a mano desde la pestaña *Actions* o con `npm run deploy`.
+
+El workflow necesita el secreto `CLOUDFLARE_API_TOKEN` (token con la plantilla *Edit Cloudflare Workers*) y la variable `CLOUDFLARE_ACCOUNT_ID` en la configuración del repositorio.
 
 ## Características del sistema
 
