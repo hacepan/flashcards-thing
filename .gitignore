@@ -5,3 +5,5 @@ node_modules/
 data/flashcards.db
 data/flashcards.db-shm
 data/flashcards.db-wal
+dist/
+.wrangler/

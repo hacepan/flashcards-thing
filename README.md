@@ -90,6 +90,18 @@ curl -X DELETE http://localhost:5000/api/subjects/redes \
 
 Cualquier petición sin la cabecera correspondiente responderá con código `401 Unauthorized`. El token no se acepta como parámetro de URL.
 
+## Publicación en Cloudflare (sitio estático)
+
+La versión pública se publica como sitio estático en `https://hacepan.dev/estudio/` mediante Cloudflare Workers. No necesita servidor ni base de datos: se genera a partir de `data/subjects/*.json`.
+
+```bash
+npm run build     # genera dist/estudio/
+npm run preview   # prueba local con el entorno de Cloudflare (http://localhost:8787/estudio/)
+npm run deploy    # genera y publica en Cloudflare
+```
+
+En la versión estática no están disponibles la API de administración ni la exportación `.db`; las estrellas se guardan en el navegador de cada usuario. Para actualizar el contenido, edita los JSON y vuelve a ejecutar `npm run deploy`.
+
 ## Características del sistema
 
 - **Persistencia local en SQLite:** Almacenamiento estructurado en `data/flashcards.db` sin dependencias externas adicionales.

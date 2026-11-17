@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <!-- App base path: "/" locally; rewritten by scripts/build-static.js (e.g. "/estudio/") -->
+  <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
   <title>Estudio</title>
   <link rel="stylesheet" href="css/styles.css">
@@ -353,7 +355,7 @@
         </div>
 
         <div class="explore-top-actions">
-          <button class="btn btn-secondary" @click="exportSubjectSQLite(currentSubject?.id)">
+          <button class="btn btn-secondary" x-show="!isStaticBuild" @click="exportSubjectSQLite(currentSubject?.id)">
             Exportar .db
           </button>
           <button class="btn btn-primary" @click="openStudyOptions(currentSubject)">

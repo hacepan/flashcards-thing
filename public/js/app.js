@@ -1,3 +1,26 @@
+// Deployment-aware paths. The <base href> in index.html is "/" when served by
+// the local Express server and e.g. "/estudio/" in the static build, so all
+// URLs below are built relative to it.
+function basePath() {
+  return new URL(document.baseURI).pathname; // always ends with "/"
+}
+
+function isStaticBuild() {
+  return document.querySelector('meta[name="static-build"]') !== null;
+}
+
+// Static builds have pre-generated JSON files instead of a live API
+function apiUrl(route) {
+  return `${basePath()}api/${route}${isStaticBuild() ? '.json' : ''}`;
+}
+
+// Current path relative to the base, e.g. "study/tgs" or ""
+function appRoute() {
+  const base = basePath();
+  const p = window.location.pathname;
+  return p.startsWith(base) ? p.slice(base.length) : p.replace(/^\//, '');
+}
+
 document.addEventListener('alpine:init', () => {
   Alpine.data('flashcardHubApp', () => ({
     // View state
@@ -28,6 +51,9 @@ document.addEventListener('alpine:init', () => {
 
     // Theme (light / dark)
     darkMode: false,
+
+    // Static build has no server (hides server-only features like .db export)
+    isStaticBuild: isStaticBuild(),
 
     // Mix in study session
     ...studySession(),
@@ -64,19 +90,20 @@ document.addEventListener('alpine:init', () => {
     },
 
     async initFromCurrentUrl() {
+      const route = appRoute();
       const path = window.location.pathname;
-      if (path.startsWith('/study/')) {
-        const sid = path.split('/')[2];
+      if (route.startsWith('study/')) {
+        const sid = route.split('/')[1];
         const sub = this.subjects.find(s => s.id === sid) || { id: sid };
         history.replaceState({ view: 'study', subjectId: sid }, '', path);
         await this.startStudying(sub, null, false);
-      } else if (path.startsWith('/explore/')) {
-        const sid = path.split('/')[2];
+      } else if (route.startsWith('explore/')) {
+        const sid = route.split('/')[1];
         const sub = this.subjects.find(s => s.id === sid) || { id: sid };
         history.replaceState({ view: 'explore', subjectId: sid }, '', path);
         await this.openExplore(sub, false);
       } else {
-        history.replaceState({ view: 'hub' }, '', '/');
+        history.replaceState({ view: 'hub' }, '', basePath());
       }
     },
 
@@ -90,13 +117,13 @@ document.addEventListener('alpine:init', () => {
         return;
       }
 
-      const path = window.location.pathname;
-      if (path.startsWith('/study/')) {
-        const sid = path.split('/')[2];
+      const route = appRoute();
+      if (route.startsWith('study/')) {
+        const sid = route.split('/')[1];
         const sub = this.subjects.find(s => s.id === sid) || { id: sid };
         this.startStudying(sub, null, false);
-      } else if (path.startsWith('/explore/')) {
-        const sid = path.split('/')[2];
+      } else if (route.startsWith('explore/')) {
+        const sid = route.split('/')[1];
         const sub = this.subjects.find(s => s.id === sid) || { id: sid };
         this.openExplore(sub, false);
       } else {
@@ -119,7 +146,7 @@ document.addEventListener('alpine:init', () => {
     async loadSubjects() {
       this.loading = true;
       try {
-        const res = await fetch('/api/subjects');
+        const res = await fetch(apiUrl('subjects'));
         const data = await res.json();
         if (data.success && Array.isArray(data.subjects)) {
           this.subjects = data.subjects;
@@ -178,8 +205,8 @@ document.addEventListener('alpine:init', () => {
     goToHub(updateHistory = true) {
       this.currentView = 'hub';
       this.currentSubject = null;
-      if (updateHistory && window.location.pathname !== '/') {
-        history.pushState({ view: 'hub' }, '', '/');
+      if (updateHistory && window.location.pathname !== basePath()) {
+        history.pushState({ view: 'hub' }, '', basePath());
       }
       this.loadSubjects();
     },
@@ -213,7 +240,7 @@ document.addEventListener('alpine:init', () => {
       this.studyModalOpen = false;
       this.loading = true;
       try {
-        const res = await fetch(`/api/subjects/${subject.id}`);
+        const res = await fetch(apiUrl(`subjects/${encodeURIComponent(subject.id)}`));
         const data = await res.json();
         if (!data.success || !data.subject || !Array.isArray(data.subject.cards)) {
           alert('Error al cargar las tarjetas de esta materia.');
@@ -224,7 +251,7 @@ document.addEventListener('alpine:init', () => {
         this.currentView = 'study';
 
         if (updateHistory) {
-          history.pushState({ view: 'study', subjectId: subject.id }, '', `/study/${subject.id}`);
+          history.pushState({ view: 'study', subjectId: subject.id }, '', `${basePath()}study/${subject.id}`);
         }
 
         const options = customOptions || {
@@ -245,7 +272,7 @@ document.addEventListener('alpine:init', () => {
     async openExplore(subject, updateHistory = true) {
       this.loading = true;
       try {
-        const res = await fetch(`/api/subjects/${subject.id}`);
+        const res = await fetch(apiUrl(`subjects/${encodeURIComponent(subject.id)}`));
         const data = await res.json();
         if (!data.success || !data.subject) {
           alert('Error al cargar la materia.');
@@ -257,7 +284,7 @@ document.addEventListener('alpine:init', () => {
         this.currentView = 'explore';
 
         if (updateHistory) {
-          history.pushState({ view: 'explore', subjectId: subject.id }, '', `/explore/${subject.id}`);
+          history.pushState({ view: 'explore', subjectId: subject.id }, '', `${basePath()}explore/${subject.id}`);
         }
       } catch (err) {
         console.error('Error opening deck explorer:', err);
@@ -281,7 +308,7 @@ document.addEventListener('alpine:init', () => {
 
     // Export subject as standalone SQLite (.db) file
     exportSubjectSQLite(subjectId) {
-      window.location.href = `/api/subjects/${subjectId}/export-sqlite`;
+      window.location.href = `${basePath()}api/subjects/${encodeURIComponent(subjectId)}/export-sqlite`;
     },
 
     // Image Resolver & Lightbox
@@ -290,7 +317,7 @@ document.addEventListener('alpine:init', () => {
       if (url.startsWith('http://') || url.startsWith('https://') || url.startsWith('data:') || url.startsWith('/')) {
         return url;
       }
-      return `/data/${url}`;
+      return `${basePath()}data/${url}`;
     },
 
     openLightbox(imageUrl, title = '') {

@@ -2,6 +2,7 @@ const Database = require('better-sqlite3');
 const path = require('path');
 const fs = require('fs');
 const os = require('os');
+const { subjectFromJSON } = require('./subjects');
 
 const DATA_DIR = path.join(__dirname, 'data');
 const SUBJECTS_DIR = path.join(DATA_DIR, 'subjects');
@@ -371,21 +372,6 @@ function scanSubjectsFolder() {
       }
     }
   }
-}
-
-// Build a subject object + cards from parsed JSON (shared by CLI and seeding)
-function subjectFromJSON(data, filePath) {
-  const fallbackId = path.basename(filePath, '.json').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
-  const cards = Array.isArray(data) ? data : (data.cards || []);
-  const subject = {
-    id: (data && data.id) || fallbackId,
-    title: (data && data.title) || fallbackId.replace(/[-_]+/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
-    category: (data && data.category) || 'General',
-    description: (data && data.description) || `Mazo importado (${cards.length} tarjetas)`,
-    icon: (data && data.icon) || '',
-    color: (data && data.color) || '#4f46e5'
-  };
-  return { subject, cards };
 }
 
 // Import any JSON subject in data/subjects that is not yet in the database.

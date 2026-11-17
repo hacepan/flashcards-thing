@@ -2,7 +2,7 @@
   "id": "teoria-sistemas-arquetipos",
   "title": "Dinámica de Sistemas y Arquetipos",
   "category": "Teoría de Sistemas",
-  "description": "Conceptos clave, estructura y puntos de apalancamiento para el segundo parcial.",
+  "description": "Conceptos clave, estructura, puntos de apalancamiento y problemas de aprendizaje para el segundo parcial.",
   "icon": "🔄",
   "color": "#8b5cf6",
   "cards": [
@@ -10,151 +10,155 @@
       "id": "1",
       "concept": "Dinámica de sistemas",
       "definition": "Forma de pensamiento sistémico para comprender problemas organizacionales identificando elementos, relaciones y procesos de realimentación en el tiempo.",
-      "tags": [
-        "Fundamentos",
-        "Sesión 9"
-      ],
+      "tags": ["Fundamentos", "Sesión 9"],
       "hint": "Padre de la disciplina: Jay Forrester"
     },
     {
       "id": "2",
       "concept": "Realimentación reforzadora",
       "definition": "Proceso de crecimiento acelerado que amplifica el comportamiento del sistema siempre en la misma dirección.",
-      "tags": [
-        "Elementos Básicos",
-        "Sesión 9"
-      ],
+      "tags": ["Elementos Básicos", "Sesión 9"],
       "hint": "Círculo virtuoso (beneficioso) o círculo vicioso (perjudicial)"
     },
     {
       "id": "3",
       "concept": "Realimentación compensadora",
       "definition": "Proceso estabilizador que tiende a nivelar el sistema y reducir la brecha entre la situación actual y una meta deseada.",
-      "tags": [
-        "Elementos Básicos",
-        "Sesión 9"
-      ],
+      "tags": ["Elementos Básicos", "Sesión 9"],
       "hint": "Icono de balanza en los diagramas"
     },
     {
       "id": "4",
       "concept": "Demora",
       "definition": "Intervalo de tiempo en el que la influencia de una variable sobre otra tarda en hacerse evidente.",
-      "tags": [
-        "Elementos Básicos",
-        "Sesión 9"
-      ],
+      "tags": ["Elementos Básicos", "Sesión 9"],
       "hint": "Genera impaciencia y oscilaciones; no es generada por una variable"
     },
     {
       "id": "5",
       "concept": "Principio de la palanca (Punto de apalancamiento)",
       "definition": "Lugar o estructura del sistema donde acciones pequeñas y focalizadas generan mejoras significativas y estables con menores recursos.",
-      "tags": [
-        "Fundamentos",
-        "Sesión 11"
-      ],
+      "tags": ["Fundamentos", "Sesión 11"],
       "hint": "No es obvio para la mayoría de los actores"
     },
     {
       "id": "6",
       "concept": "Diagramas de Forrester",
       "definition": "Representación gráfica cualitativa basada en una interpretación hidrodinámica del sistema que sirve de base para simulaciones matemáticas.",
-      "tags": [
-        "Modelado",
-        "Sesión 9"
-      ],
+      "tags": ["Modelado", "Sesión 9"],
       "hint": "Niveles, flujos y variables auxiliares (ej. Vensim, InsightMaker)"
     },
     {
       "id": "7",
       "concept": "Disciplinas de la organización inteligente",
       "definition": "Cinco prácticas de aprendizaje continuo: pensamiento sistémico, dominio personal, modelos mentales, aprendizaje en equipo y visión compartida.",
-      "tags": [
-        "Peter Senge",
-        "Sesión 9"
-      ],
+      "tags": ["Peter Senge", "Sesión 9"],
       "hint": "La quinta disciplina es la que integra a las otras cuatro"
     },
     {
       "id": "8",
       "concept": "Arquetipo Límites del Crecimiento: Composición",
       "definition": "Un proceso reforzador (espiral de éxito) choca con un proceso compensador (freno) activado por una condición limitativa.",
-      "tags": [
-        "Arquetipos",
-        "Sesión 9"
-      ],
+      "tags": ["Arquetipos", "Sesión 9"],
       "hint": "Reacción usual errónea: presionar más el proceso reforzador"
     },
     {
       "id": "9",
       "concept": "Cómo resolver: Límites del Crecimiento",
       "definition": "Modificar, reducir o eliminar la condición limitativa y minimizar las demoras en el proceso compensador.",
-      "tags": [
-        "Puntos de Apalancamiento",
-        "Sesión 9"
-      ],
+      "tags": ["Puntos de Apalancamiento", "Sesión 9"],
       "hint": "Nunca presiones más el motor de crecimiento"
     },
     {
       "id": "10",
       "concept": "Arquetipo Desplazamiento de la Carga: Composición",
       "definition": "Dos procesos compensadores (solución sintomática y solución fundamental) más un proceso reforzador (efecto lateral) que atrofia la solución de fondo.",
-      "tags": [
-        "Arquetipos",
-        "Sesión 11"
-      ],
+      "tags": ["Arquetipos", "Sesión 11"],
       "hint": "Alivio rápido hoy, crisis periódicas mañana"
     },
     {
       "id": "11",
       "concept": "Cómo resolver: Desplazamiento de la Carga",
       "definition": "Debilitar la solución sintomática (decisión de decir la verdad) y fortalecer la solución fundamental con visión de largo plazo.",
-      "tags": [
-        "Puntos de Apalancamiento",
-        "Sesión 11"
-      ],
+      "tags": ["Puntos de Apalancamiento", "Sesión 11"],
       "hint": "Atacar la raíz y cortar la dependencia del parche"
     },
     {
       "id": "12",
       "concept": "Arquetipo Erosión de Metas: Composición",
       "definition": "Variante del desplazamiento de la carga donde la solución sintomática consiste en bajar los estándares de calidad o flexibilizar los objetivos originales.",
-      "tags": [
-        "Arquetipos",
-        "Sesión 11"
-      ],
+      "tags": ["Arquetipos", "Sesión 11"],
       "hint": "Se cierra la brecha bajando la vara en lugar de mejorar la realidad"
     },
     {
       "id": "13",
       "concept": "Cómo resolver: Erosión de Metas",
       "definition": "Debilitar la solución sintomática (no ajustar la meta a la baja), sostener los estándares originales y fortalecer las acciones fundamentales.",
-      "tags": [
-        "Puntos de Apalancamiento",
-        "Sesión 11"
-      ],
+      "tags": ["Puntos de Apalancamiento", "Sesión 11"],
       "hint": "Mantener la calidad y mejorar gradualmente la meta"
     },
     {
       "id": "14",
       "concept": "Arquetipo Crecimiento y Subinversión: Composición",
       "definition": "Combina Límites del Crecimiento y Erosión de Metas; ocurre cuando se invierte menos o más lento de lo que exige la demanda, deteriorando la calidad.",
-      "tags": [
-        "Arquetipos",
-        "Sesión 13"
-      ],
+      "tags": ["Arquetipos", "Sesión 13"],
       "hint": "Caso clásico: WonderTech (el proceso es lento como la rana hervida)"
     },
     {
       "id": "15",
       "concept": "Cómo resolver: Crecimiento y Subinversión",
       "definition": "Construir capacidad por encima de la demanda actual (asumir riesgo empresario), minimizar las demoras y sostener las pautas de calidad.",
-      "tags": [
-        "Puntos de Apalancamiento",
-        "Sesión 13"
-      ],
+      "tags": ["Puntos de Apalancamiento", "Sesión 13"],
       "hint": "Invertir antes de que caiga la calidad y se pierdan clientes"
+    },
+    {
+      "id": "16",
+      "concept": "Problema de aprendizaje: Yo soy mi puesto",
+      "definition": "Confundir las tareas diarias con la propia identidad, limitando la responsabilidad al cargo ocupado sin ver cómo interactúan las partes en el resultado global.",
+      "tags": ["Problemas de Aprendizaje", "Peter Senge"],
+      "hint": "Ejemplo de los obreros torneros o los 3 pernos distintos en el motor"
+    },
+    {
+      "id": "17",
+      "concept": "Problema de aprendizaje: El enemigo externo",
+      "definition": "Propensión a culpar a un factor, departamento o agente ajeno cuando las cosas salen mal, ignorando que el adentro y el afuera forman parte del mismo sistema.",
+      "tags": ["Problemas de Aprendizaje", "Peter Senge"],
+      "hint": "Subproducto de 'Yo soy mi puesto'; impide ver nuestra propia influencia"
+    },
+    {
+      "id": "18",
+      "concept": "Problema de aprendizaje: La ilusión de hacerse cargo",
+      "definition": "Confundir la verdadera proactividad con reaccionar agresivamente contra un enemigo externo antes de que estalle una crisis, intensificando a menudo los propios problemas.",
+      "tags": ["Problemas de Aprendizaje", "Peter Senge"],
+      "hint": "Es reactividad disfrazada; la verdadera proactividad nace de cambiar el modo de pensar"
+    },
+    {
+      "id": "19",
+      "concept": "Problema de aprendizaje: La fijación en los hechos",
+      "definition": "Condicionamiento a ver la vida como una serie de acontecimientos inmediatos con causas obvias, impidiendo percibir los patrones lentos y graduales que subyacen.",
+      "tags": ["Problemas de Aprendizaje", "Peter Senge"],
+      "hint": "Instinto evolutivo del cavernícola: solo sirve para reaccionar, no para crear"
+    },
+    {
+      "id": "20",
+      "concept": "Problema de aprendizaje: La parábola de la rana hervida",
+      "definition": "Incapacidad para detectar y adaptarse a amenazas de supervivencia que avanzan de forma lenta y gradual porque el sistema solo reacciona ante cambios bruscos.",
+      "tags": ["Problemas de Aprendizaje", "Peter Senge"],
+      "hint": "Hay que aminorar el ritmo frenético para ver los procesos graduales"
+    },
+    {
+      "id": "21",
+      "concept": "Problema de aprendizaje: La ilusión de que se aprende con la experiencia",
+      "definition": "Dilema de intentar aprender por ensayo y error cuando las consecuencias de las decisiones trascienden nuestro horizonte de aprendizaje en tiempo o espacio.",
+      "tags": ["Problemas de Aprendizaje", "Peter Senge"],
+      "hint": "Las divisiones funcionales se vuelven 'chimeneas' aisladas"
+    },
+    {
+      "id": "22",
+      "concept": "Problema de aprendizaje: El mito del equipo administrativo",
+      "definition": "Falsa creencia de que un grupo de managers resolverá problemas complejos, cuando en realidad defienden su territorio y callan desacuerdos bajo presión.",
+      "tags": ["Problemas de Aprendizaje", "Peter Senge"],
+      "hint": "Chris Argyris lo llama 'incompetencia calificada'"
     }
   ]
 }

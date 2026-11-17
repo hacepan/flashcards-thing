@@ -1,0 +1,16 @@
+// Cloudflare Workers config. Build first with `npm run build`, then `npm run deploy`.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hacepan-estudio",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  // Serves the whole hacepan.dev hostname (the app lives under /estudio/).
+  // Cloudflare creates the DNS record automatically.
+  "routes": [
+    { "pattern": "hacepan.dev", "custom_domain": true }
+  ]
+}
