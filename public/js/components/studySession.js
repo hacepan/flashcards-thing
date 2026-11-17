@@ -97,13 +97,6 @@ function studySession() {
         card.isStarred = true;
       }
       this.saveStarred();
-
-      // Also persist to SQLite backend
-      try {
-        await fetch(`/api/cards/${card.id}/star`, { method: 'POST' });
-      } catch (e) {
-        // local storage fallback
-      }
     },
 
     // Get current active card reliably

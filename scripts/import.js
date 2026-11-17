@@ -9,7 +9,7 @@
 
 const path = require('path');
 const fs = require('fs');
-const { saveSubjectWithCards, importSQLiteFile } = require('../database');
+const { saveSubjectWithCards, importSQLiteFile, subjectFromJSON } = require('../database');
 
 const filePath = process.argv[2];
 
@@ -30,19 +30,7 @@ const ext = path.extname(resolvedPath).toLowerCase();
 if (ext === '.json') {
   try {
     const raw = fs.readFileSync(resolvedPath, 'utf8');
-    const data = JSON.parse(raw);
-
-    const fallbackId = path.basename(resolvedPath, '.json').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
-    const cards = Array.isArray(data) ? data : (data.cards || []);
-
-    const subjectObj = {
-      id: (data && data.id) || fallbackId,
-      title: (data && data.title) || fallbackId.replace(/[-_]+/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
-      category: (data && data.category) || 'General',
-      description: (data && data.description) || `Mazo importado (${cards.length} tarjetas)`,
-      icon: (data && data.icon) || '',
-      color: (data && data.color) || '#4f46e5'
-    };
+    const { subject: subjectObj, cards } = subjectFromJSON(JSON.parse(raw), resolvedPath);
 
     saveSubjectWithCards(subjectObj, cards);
     console.log(`✅ Materia "${subjectObj.title}" importada con éxito con ${cards.length} tarjetas.`);

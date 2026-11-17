@@ -41,7 +41,7 @@ El sistema proporciona un entorno de estudio enfocado en la retención activa y 
 
 4. Definir las variables requeridas en `.env`:
    - `PORT`: Puerto de escucha del servidor HTTP (por defecto `5000`).
-   - `ADMIN_TOKEN`: Clave secreta para autorizar operaciones de administración en la API.
+   - `ADMIN_TOKEN`: Clave secreta para autorizar operaciones de administración en la API. Si no se define, la API de administración queda deshabilitada (el CLI de importación sigue funcionando).
 
 ## Ejecución
 
@@ -88,7 +88,7 @@ curl -X DELETE http://localhost:5000/api/subjects/redes \
   -H "x-admin-token: tu_token_secreto_definido_en_env"
 ```
 
-Cualquier petición sin la cabecera correspondiente responderá con código `401 Unauthorized`.
+Cualquier petición sin la cabecera correspondiente responderá con código `401 Unauthorized`. El token no se acepta como parámetro de URL.
 
 ## Características del sistema
 

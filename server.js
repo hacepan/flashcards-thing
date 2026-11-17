@@ -13,7 +13,10 @@ if (fs.existsSync(envPath) && typeof process.loadEnvFile === 'function') {
   }
 }
 
-const ADMIN_TOKEN = process.env.ADMIN_TOKEN || 'flashcards_admin_secret_token';
+const crypto = require('crypto');
+
+// No default: if ADMIN_TOKEN is unset, admin endpoints are disabled.
+const ADMIN_TOKEN = process.env.ADMIN_TOKEN || null;
 
 const {
   db,
@@ -41,12 +44,25 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use('/data', express.static(path.join(__dirname, 'data')));
 
 // Authentication middleware for administrative mutations
-function requireAdminAuth(req, res, next) {
-  const token = req.headers['x-admin-token'] || 
-                (req.headers['authorization']?.startsWith('Bearer ') ? req.headers['authorization'].slice(7) : null) || 
-                req.query.token;
+// (Header-only: tokens in query strings leak into logs and browser history.)
+function tokensMatch(given, expected) {
+  const a = crypto.createHash('sha256').update(String(given)).digest();
+  const b = crypto.createHash('sha256').update(String(expected)).digest();
+  return crypto.timingSafeEqual(a, b);
+}
 
-  if (!token || token !== ADMIN_TOKEN) {
+function requireAdminAuth(req, res, next) {
+  if (!ADMIN_TOKEN) {
+    return res.status(503).json({
+      success: false,
+      error: 'Administración deshabilitada: defina ADMIN_TOKEN en el archivo .env.'
+    });
+  }
+
+  const token = req.headers['x-admin-token'] ||
+                (req.headers['authorization']?.startsWith('Bearer ') ? req.headers['authorization'].slice(7) : null);
+
+  if (!token || !tokensMatch(token, ADMIN_TOKEN)) {
     return res.status(401).json({
       success: false,
       error: 'Acceso no autorizado. Se requiere un token de administrador válido.'
@@ -195,8 +211,9 @@ app.delete('/api/subjects/:id', requireAdminAuth, (req, res) => {
   }
 });
 
-// API: Toggle card star in SQLite (Public interaction for study)
-app.post('/api/cards/:id/star', (req, res) => {
+// API: Toggle card's global "starred" flag in SQLite (PRIVATE - REQUIRES ADMIN TOKEN)
+// Students' personal stars live in their browser's localStorage instead.
+app.post('/api/cards/:id/star', requireAdminAuth, (req, res) => {
   const cardId = parseInt(req.params.id, 10);
   try {
     const card = cardQueries.getById.get(cardId);
@@ -211,11 +228,20 @@ app.post('/api/cards/:id/star', (req, res) => {
   }
 });
 
-// API: Record study session results (Public interaction for study)
-app.post('/api/study/record', (req, res) => {
+// API: Record study session results (PRIVATE - REQUIRES ADMIN TOKEN)
+app.post('/api/study/record', requireAdminAuth, (req, res) => {
   try {
     const { subjectId, cardsStudied, score, accuracy, cardReviews } = req.body;
     if (!subjectId) return res.status(400).json({ success: false, error: 'Falta subjectId' });
+    if (!subjectQueries.getById.get(subjectId)) {
+      return res.status(404).json({ success: false, error: 'Materia no encontrada.' });
+    }
+
+    const isNonNegInt = v => v === undefined || (Number.isInteger(v) && v >= 0);
+    if (!isNonNegInt(cardsStudied) || !isNonNegInt(score) ||
+        (accuracy !== undefined && !(typeof accuracy === 'number' && accuracy >= 0 && accuracy <= 100))) {
+      return res.status(400).json({ success: false, error: 'Valores de sesión inválidos.' });
+    }
 
     historyQueries.add.run({
       subject_id: subjectId,
@@ -226,7 +252,9 @@ app.post('/api/study/record', (req, res) => {
 
     if (Array.isArray(cardReviews)) {
       for (const rev of cardReviews) {
-        if (rev.id) {
+        // Only count reviews for cards that belong to this subject
+        const card = rev && rev.id ? cardQueries.getById.get(rev.id) : null;
+        if (card && card.subject_id === subjectId) {
           cardQueries.recordReview.run({
             id: rev.id,
             is_correct: rev.isCorrect ? 1 : 0
@@ -293,5 +321,9 @@ app.get('*', (req, res) => {
 
 app.listen(PORT, () => {
   console.log(`Flashcards Studio running with SQLite at http://localhost:${PORT}`);
-  console.log(`Admin authentication active. Endpoints POST/DELETE protected.`);
+  if (ADMIN_TOKEN) {
+    console.log(`Admin authentication active. Endpoints POST/DELETE protected.`);
+  } else {
+    console.warn(`ADMIN_TOKEN not set: admin endpoints are disabled. Use "npm run import" or set ADMIN_TOKEN in .env.`);
+  }
 });

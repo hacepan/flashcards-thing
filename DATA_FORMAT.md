@@ -10,11 +10,12 @@ La interfaz web pública **no permite que terceros suban ni alteren contenidos**
 
 El archivo `.env` en la raíz del proyecto define tu token secreto:
 ```env
-ADMIN_TOKEN=flashcards_admin_secret_token
+ADMIN_TOKEN=tu_token_secreto_aqui
 PORT=5000
 ```
 > [!IMPORTANT]
-> El archivo `.env` está en `.gitignore` para no ser compartido públicamente. Puedes cambiar el valor de `ADMIN_TOKEN` por cualquier clave secreta que desees.
+> El archivo `.env` está en `.gitignore` para no ser compartido públicamente. Usa una clave larga y aleatoria (por ejemplo, `openssl rand -hex 32`).
+> Si `ADMIN_TOKEN` no está definido, los endpoints de administración quedan **deshabilitados** (responden `503`). El script CLI sigue funcionando sin token.
 
 ---
 
@@ -38,13 +39,13 @@ El script valida las tablas, inserta los registros y actualiza la base de datos 
 ---
 
 ### Método 2: Endpoint Privado con Token de Autenticación
-Los endpoints de escritura requieren el encabezado `x-admin-token` o `Authorization: Bearer <token>`:
+Los endpoints de escritura requieren el encabezado `x-admin-token` o `Authorization: Bearer <token>` (el token **no** se acepta como parámetro en la URL):
 
 #### 1. Crear / Actualizar materia con JSON:
 ```bash
 curl -X POST http://localhost:5000/api/subjects \
   -H "Content-Type: application/json" \
-  -H "x-admin-token: flashcards_admin_secret_token" \
+  -H "x-admin-token: tu_token_secreto_aqui" \
   -d '{
     "id": "redes",
     "title": "Redes de Computadoras",
@@ -64,14 +65,14 @@ curl -X POST http://localhost:5000/api/subjects \
 ```bash
 curl -X POST http://localhost:5000/api/import-sqlite-raw \
   -H "Content-Type: application/octet-stream" \
-  -H "x-admin-token: flashcards_admin_secret_token" \
+  -H "x-admin-token: tu_token_secreto_aqui" \
   --data-binary @ruta/a/tu_materia.db
 ```
 
 #### 3. Eliminar una materia:
 ```bash
 curl -X DELETE http://localhost:5000/api/subjects/redes \
-  -H "x-admin-token: flashcards_admin_secret_token"
+  -H "x-admin-token: tu_token_secreto_aqui"
 ```
 
 > [!NOTE]
@@ -96,6 +97,7 @@ curl -X DELETE http://localhost:5000/api/subjects/redes \
 | :--- | :--- | :--- |
 | `id` | `INTEGER PRIMARY KEY` | Autoincremental |
 | `subject_id`| `TEXT NOT NULL` | Clave foránea referenciando `subjects(id)` |
+| `source_key`| `TEXT` | Valor del campo `id` de la tarjeta en el archivo de origen (único por materia) |
 | `concept` | `TEXT NOT NULL` | Pregunta / Concepto (Frente) |
 | `definition`| `TEXT NOT NULL` | Respuesta / Definición (Reverso) |
 | `tags` | `TEXT` | JSON array de tags (ej: `'["Unidad 1", "Leyes"]'`) |
@@ -105,6 +107,20 @@ curl -X DELETE http://localhost:5000/api/subjects/redes \
 | `is_starred`| `INTEGER` | 1 si está marcada como difícil, 0 si no |
 
 ---
+
+## 🔁 Reimportar y actualizar materias
+
+Al reimportar una materia, las tarjetas existentes se **actualizan en su lugar** (conservando su id interno, estrellas y estadísticas de repaso) en lugar de recrearse:
+
+- Cada tarjeta se identifica por su campo `id` del JSON (p. ej. `"id": "12"`). Debe ser único dentro de la materia y **no debe cambiar** aunque edites el concepto o la definición.
+- Si una tarjeta no tiene `id`, se identifica por el texto exacto de `concept`.
+- Las tarjetas que ya no aparecen en el archivo se eliminan; las nuevas se agregan.
+
+Para tarjetas nuevas, usa el siguiente número libre como `id` en lugar de renumerar las existentes.
+
+## 🗃️ Base de datos y control de versiones
+
+`data/flashcards.db` **no** se versiona en git (contiene el progreso de estudio local). Los archivos JSON de `data/subjects/` son la fuente de verdad: al iniciar el servidor, cualquier materia JSON que aún no exista en la base de datos se importa automáticamente. Para actualizar una materia ya existente usa `npm run import`.
 
 ## 🖼️ Imágenes y Diagramas
 Guarda tus imágenes en [`data/images/`](file:///home/santi/Documents/code/flashcards_estudio/data/images) y referéncialas en tus tarjetas con `"images/nombre_archivo.svg"`. Al hacer clic sobre cualquier imagen en la tarjeta se abrirá el visor Lightbox en pantalla completa.
