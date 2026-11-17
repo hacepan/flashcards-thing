@@ -60,6 +60,13 @@
       "hint": "La quinta disciplina es la que integra a las otras cuatro"
     },
     {
+      "id": "23",
+      "concept": "Arquetipos sistémicos",
+      "definition": "Esquemas simplificados de las características más significativas de situaciones problemáticas con dinámicas complejas. Son patrones de comportamiento que subyacen en la complejidad de los problemas organizacionales.",
+      "tags": ["Arquetipos", "Fundamentos"],
+      "hint": "Ej.: Límites del crecimiento, Desplazamiento de la carga, Erosión de metas, Crecimiento y subinversión"
+    },
+    {
       "id": "8",
       "concept": "Arquetipo Límites del Crecimiento: Composición",
       "definition": "Un proceso reforzador (espiral de éxito) choca con un proceso compensador (freno) activado por una condición limitativa.",
