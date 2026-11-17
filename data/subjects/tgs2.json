@@ -109,7 +109,8 @@
       "concept": "Arquetipo Crecimiento y Subinversión: Composición",
       "definition": "Combina Límites del Crecimiento y Erosión de Metas; ocurre cuando se invierte menos o más lento de lo que exige la demanda, deteriorando la calidad.",
       "tags": ["Arquetipos", "Sesión 13"],
-      "hint": "Caso clásico: WonderTech (el proceso es lento como la rana hervida)"
+      "hint": "Caso clásico: WonderTech (el proceso es lento como la rana hervida)",
+      "image": "images/tgs2_crecimiento_subinversion.svg"
     },
     {
       "id": "15",
