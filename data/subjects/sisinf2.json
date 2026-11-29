@@ -1,0 +1,434 @@
+{
+  "id": "sistemas-informacion-1-uade",
+  "title": "Sistemas de Información I (Clases 9 a 17)",
+  "category": "Sistemas de Información",
+  "description": "Mazo completo de conceptos, definiciones, simbología de cursogramas, metodologías ágiles, administración de proyectos y teoría de sistemas organizacionales.",
+  "icon": "",
+  "color": "#2563eb",
+  "cards": [
+    {
+      "id": "1",
+      "concept": "Estructura Organizacional (Mintzberg)",
+      "definition": "La suma total de las formas en que el trabajo es dividido entre diferentes tareas y luego es lograda su coordinación entre estas tareas.",
+      "tags": [
+        "Clase 9",
+        "Organización"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Combina dos ejes fundamentales: división del trabajo y coordinación."
+    },
+    {
+      "id": "2",
+      "concept": "Operación Básica: Comprar (Pasos)",
+      "definition": "Proceso que incluye compras extraordinarias, menores e importaciones. Sus 6 pasos son: 1) Solicitud de compra, 2) Selección del proveedor, 3) Decisión de compra, 4) Recepción, 5) Almacenaje y 6) Registración.",
+      "tags": [
+        "Clase 9",
+        "Operaciones Básicas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Empieza con una necesidad interna (solicitud) y termina en la contabilidad (registración)."
+    },
+    {
+      "id": "3",
+      "concept": "Normas de Control en la Operación Pagar",
+      "definition": "Exige: 1) Un solo responsable del tesoro, 2) Separación de tareas (manejo de fondos vs. registración), 3) Fondos separados para cobranzas y pagos, 4) Rotación de personal y 5) Sistema contable confiable.",
+      "tags": [
+        "Clase 9",
+        "Operaciones Básicas",
+        "Control Interno"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Busca evitar el manejo discrecional de fondos mediante el control por oposición."
+    },
+    {
+      "id": "4",
+      "concept": "Modalidades de Producción (Díaz)",
+      "definition": "Se clasifica en 5 tipos: por montaje (operaciones distintas para un producto), continua (sobre material original), por órdenes (a pedido del cliente), por lotes (cantidades determinadas) y en serie (gran escala estandarizada).",
+      "tags": [
+        "Clase 9",
+        "Producción"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Ejemplos: papel (continua), vestimenta (lotes), autos (en serie)."
+    },
+    {
+      "id": "5",
+      "concept": "Áreas Funcionales Principales (Solana)",
+      "definition": "Las 4 áreas clave de una organización son: Comercialización (venta y distribución), Producción (transformación de insumos), Finanzas y Control (recursos) y Personal (talento humano).",
+      "tags": [
+        "Clase 9",
+        "Áreas Funcionales"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Son los cuatro pilares departamentales clásicos de la empresa."
+    },
+    {
+      "id": "6",
+      "concept": "Marketing (Philip Kotler)",
+      "definition": "Actividad humana cuya finalidad consiste en satisfacer las necesidades y deseos del ser humano mediante procesos de intercambio.",
+      "tags": [
+        "Clase 9",
+        "Comercialización"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Diferencia entre necesidad (privación), deseo (forma que adopta) y demanda."
+    },
+    {
+      "id": "7",
+      "concept": "Marketing Operacional vs. Marketing Estratégico",
+      "definition": "El Operacional se enfoca en la gestión comercial de corto plazo y cumplimiento de ventas (4P: producto, precio, plaza, promoción). El Estratégico analiza las necesidades de fondo y la evolución del mercado.",
+      "tags": [
+        "Clase 9",
+        "Comercialización"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Uno ejecuta las políticas comerciales diarias; el otro observa hacia dónde va el mercado."
+    },
+    {
+      "id": "8",
+      "concept": "Variables Controlables vs. No Controlables (Marketing)",
+      "definition": "Las controlables (4P) son Producto, Precio, Plaza y Promoción. Las no controlables incluyen el ambiente cultural/social, político/legal, económico, la competencia y los recursos de la empresa.",
+      "tags": [
+        "Clase 9",
+        "Comercialización"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "El consumidor está en el centro; las variables internas se gestionan, a las externas hay que adaptarse."
+    },
+    {
+      "id": "9",
+      "concept": "Sistema de Producción (Entradas, Proceso y Salidas)",
+      "definition": "Transforma entradas (materias primas, mano de obra, energía, capital, información) mediante un subsistema de conversión en productos o servicios, regulado por un subsistema de control por realimentación.",
+      "tags": [
+        "Clase 9",
+        "Producción"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Se evalúa bajo 4 criterios clave: costo, calidad, flexibilidad y entrega."
+    },
+    {
+      "id": "10",
+      "concept": "Decisiones de Producción (Estratégicas, Tácticas y Logísticas)",
+      "definition": "Estratégicas: producto, tecnología, procesos y planta. Tácticas: programación, inventarios, mano de obra y control. Logísticas: mantenimiento, abastecimiento, expedición y manejo de materiales.",
+      "tags": [
+        "Clase 9",
+        "Producción"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Van desde el diseño estructural de la planta hasta la operación y flujo diario."
+    },
+    {
+      "id": "11",
+      "concept": "Las 3 Decisiones Financieras Fundamentales",
+      "definition": "1) Inversión (aplicar recursos en activos que generen valor), 2) Financiamiento (combinación entre deuda y capital propio) y 3) Dividendos (distribuir o reinvertir utilidades).",
+      "tags": [
+        "Clase 10",
+        "Finanzas y Control"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Su objetivo global es maximizar el valor de la empresa."
+    },
+    {
+      "id": "12",
+      "concept": "Alineamiento Estratégico de RR. HH. (Transitividad e Integración)",
+      "definition": "Transitividad: alinear gestión de RR. HH. con gestión de negocios. Integración Vertical: Plan Estratégico de Negocios con Plan Estratégico de RR. HH. Integración Horizontal: Gestión de RR. HH. con Plan Estratégico de RR. HH.",
+      "tags": [
+        "Clase 10",
+        "Personal"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "El puesto de trabajo y su análisis son el nexo operativo con la estrategia."
+    },
+    {
+      "id": "13",
+      "concept": "Control Interno: Definición y Objetivo (Díaz)",
+      "definition": "Garantiza que la situación del negocio se refleje mediante información contable confiable. Su objetivo es prevenir errores y fraudes, asegurar registraciones fuente de informes y detectar desvíos operativos.",
+      "tags": [
+        "Clase 10",
+        "Control Interno"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Se apoya en tres pilares: precisión, confiabilidad y control."
+    },
+    {
+      "id": "14",
+      "concept": "Control por Oposición (Separación de Funciones)",
+      "definition": "Norma de control interno según la cual ninguna persona debe controlar todas las fases de una operación ni controlarse a sí misma (ej. quien factura no concilia cuentas; quien custodia stock no hace inventarios).",
+      "tags": [
+        "Clase 10",
+        "Control Interno"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "También aplica a que los vendedores no aprueben límites de crédito."
+    },
+    {
+      "id": "15",
+      "concept": "Cursograma (Cavia)",
+      "definition": "Representación gráfica de las rutinas o procedimientos administrativos de una organización que muestra los sectores intervinientes, los soportes de información y el detalle de cada proceso.",
+      "tags": [
+        "Clase 10",
+        "Clase 11",
+        "Cursogramas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Sirve para auditar formularios, archivos, controles y fallas de control interno."
+    },
+    {
+      "id": "16",
+      "concept": "Símbolos de Cursograma: Operación vs. Control vs. Demora",
+      "definition": "Operación: acción de elaborar, modificar o incorporar información (emitir, firmar). Control: verificación o cotejo de datos/cálculos. Demora: detención transitoria del proceso en espera de un evento.",
+      "tags": [
+        "Clase 11",
+        "Cursogramas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "También existe 'Control con operación' cuando se consultan datos para validar un soporte."
+    },
+    {
+      "id": "17",
+      "concept": "Archivo Transitorio vs. Archivo Definitivo",
+      "definition": "Transitorio: almacenamiento sistemático temporario de soportes para consultas o procesamientos posteriores. Definitivo: almacenamiento permanente por disposiciones legales o consulta prolongada.",
+      "tags": [
+        "Clase 11",
+        "Cursogramas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "La diferencia radica en si el documento volverá a moverse en el circuito o queda retenido a largo plazo."
+    },
+    {
+      "id": "18",
+      "concept": "Traslado vs. Toma de Información (Cursogramas)",
+      "definition": "Traslado: desplazamiento físico del soporte de información (línea continua con flecha). Toma de información: desplazamiento de datos sin mover físicamente el soporte, extrayéndolos de un archivo/listado (línea de trazos).",
+      "tags": [
+        "Clase 11",
+        "Cursogramas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Línea continua = viaja el papel/documento; línea punteada = solo viaja el dato."
+    },
+    {
+      "id": "19",
+      "concept": "Metodología de Desarrollo de Software",
+      "definition": "Marco de trabajo que mediante herramientas y procedimientos se utiliza para estructurar, planear y controlar el proceso de desarrollo en sistemas de información.",
+      "tags": [
+        "Clase 12-13",
+        "Gestión Ágil"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Se elige evaluando 4 factores: tiempo, presupuesto, equipo de trabajo y tecnología."
+    },
+    {
+      "id": "20",
+      "concept": "Manifiesto por el Desarrollo Ágil de Software (4 Valores)",
+      "definition": "Valora: 1) Individuos e interacciones sobre procesos y herramientas, 2) Software funcionando sobre documentación extensiva, 3) Colaboración con el cliente sobre negociación contractual y 4) Respuesta ante el cambio sobre seguir un plan.",
+      "tags": [
+        "Clase 12-13",
+        "Gestión Ágil"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Lo de la derecha tiene valor, pero se prioriza siempre lo de la izquierda."
+    },
+    {
+      "id": "21",
+      "concept": "Iteración e Inspección vs. Entrega Incremental",
+      "definition": "Iteración e inspección: ciclos cortos para aprender, adaptar y entregar valor de forma continua. Entrega incremental: entregar en pasos pequeños y medibles para maximizar el valor y minimizar el riesgo.",
+      "tags": [
+        "Clase 12-13",
+        "Gestión Ágil"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Analogía de la Mona Lisa: en lugar de entregar partes sueltas, se entrega primero un boceto completo y se va refinando."
+    },
+    {
+      "id": "22",
+      "concept": "Triángulo de Restricciones: Tradicional (Cascada) vs. Ágil",
+      "definition": "En el enfoque Tradicional, el alcance es fijo y los costos/plazos son estimados. En el enfoque Ágil, los costos y plazos son fijos (Sprints) y el alcance es variable (viaje de descubrimiento).",
+      "tags": [
+        "Clase 12-13",
+        "Gestión Ágil"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "El triángulo se invierte: en Ágil se fija el tiempo y equipo, y se prioriza qué entra en el alcance."
+    },
+    {
+      "id": "23",
+      "concept": "Scrum (Scrum Guide 2020)",
+      "definition": "Marco de trabajo mediante el cual las personas pueden hacer frente a problemas adaptativos complejos, mientras entregan creativa y productivamente productos del mayor valor posible.",
+      "tags": [
+        "Clase 14",
+        "Scrum"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Sus 5 valores son: Foco, Coraje, Apertura, Compromiso y Respeto."
+    },
+    {
+      "id": "24",
+      "concept": "Sprint Goal vs. Meta de Sprint",
+      "definition": "El Sprint Goal define el objetivo que se persigue en el Sprint (el qué/para qué), mientras que la Meta de Sprint define cómo demostrar objetivamente que realmente se logró.",
+      "tags": [
+        "Clase 14",
+        "Scrum"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Ejemplo aeropuerto: Sprint Goal = aeropuerto mínimamente operativo; Meta = realizar un vuelo básico con pasajeros."
+    },
+    {
+      "id": "25",
+      "concept": "MVP (Mínimo Producto Viable) vs. MDP (Minimum Delightful Product)",
+      "definition": "MVP: versión mínima funcional para validar si el problema existe. MDP: cubre funcional + confiable + útil + diseño emotivo; se usa en mercados existentes donde la diferenciación está en la experiencia.",
+      "tags": [
+        "Clase 14",
+        "Producto Ágil"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Si validas problema -> MVP; si compites por experiencia de usuario -> MDP."
+    },
+    {
+      "id": "26",
+      "concept": "Administración de Proyectos de Software (Pressman)",
+      "definition": "Involucra la planificación, monitoreo y control del personal, procesos y acciones que ocurren conforme el software evoluciona desde un concepto preliminar hasta su despliegue operativo completo.",
+      "tags": [
+        "Clase 15",
+        "Administración de Proyectos"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Es la única forma conocida para manejar la complejidad en desarrollos con muchas personas y plazos largos."
+    },
+    {
+      "id": "27",
+      "concept": "Las 4 P de la Administración de Proyectos (Pressman)",
+      "definition": "1) Personal (atraer, motivar y organizar el equipo), 2) Producto (objetivos, ámbito y restricciones), 3) Proceso (calidad, configuración y mediciones) y 4) Proyecto (planificar, monitorear y controlar con ciclo PHVA).",
+      "tags": [
+        "Clase 15",
+        "Administración de Proyectos"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "El producto documental inicial que consolida esto es el Plan de Proyecto."
+    },
+    {
+      "id": "28",
+      "concept": "Modelo MOI de Liderazgo (Pressman)",
+      "definition": "Sigla de las tres habilidades clave de un líder técnico: Motivación (alentar a producir al máximo), Organización (moldear procesos para lograr el producto) e Ideas o innovación (fomentar la creatividad dentro de límites).",
+      "tags": [
+        "Clase 15",
+        "Administración de Proyectos"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "M-O-I: Equipo motivado, procesos que funcionan e ideas hechas realidad."
+    },
+    {
+      "id": "29",
+      "concept": "Ingeniería de Software (Pressman)",
+      "definition": "Disciplina formada por un proceso (organiza el trabajo), un conjunto de métodos o prácticas (guían el desarrollo) y un arreglo de herramientas (facilitan la construcción) para elaborar software de alta calidad.",
+      "tags": [
+        "Clase 15",
+        "Ingeniería de Software"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "El software es tanto un producto como el vehículo que distribuye información."
+    },
+    {
+      "id": "30",
+      "concept": "Sinergia en Sistemas (Emery, 1969)",
+      "definition": "Principio por el cual el total de un sistema es mayor que la suma de sus partes, producto de la integración, la interacción y el intercambio de información entre subsistemas especializados.",
+      "tags": [
+        "Clase 15",
+        "Clase 17",
+        "Teoría de Sistemas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Subsistemas especializados + información compartida = un sistema integrado."
+    },
+    {
+      "id": "31",
+      "concept": "Interfaces del Sistema (Emery, 1969)",
+      "definition": "Puntos de contacto entre subsistemas o con el ambiente que asumen la forma de entradas y salidas. Pueden ser físicas (sensores, botones, equipos) o de información (datos, mensajes, archivos, señales).",
+      "tags": [
+        "Clase 15",
+        "Teoría de Sistemas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Las interacciones ocurren por el acoplamiento entre entradas y salidas."
+    },
+    {
+      "id": "32",
+      "concept": "Estructura Jerárquica del Sistema (Emery, 1969)",
+      "definition": "Manera en que se combinan jerárquicamente las tareas elementales para constituir el sistema total. Surge de fragmentar objetivos globales en subobjetivos manejables, lo cual introduce problemas de coordinación.",
+      "tags": [
+        "Clase 15",
+        "Clase 17",
+        "Teoría de Sistemas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Las unidades superiores requieren autoridad para dirigir a las inferiores hacia la meta global."
+    },
+    {
+      "id": "33",
+      "concept": "Las 4 Formas de Interacción entre Subunidades (Emery)",
+      "definition": "1) En serie (A -> B -> C), 2) En paralelo (A -> B y A -> C), 3) Con retroacción directa o inmediata (A -> B -> A) y 4) Con retroacción indirecta (A -> B -> C -> A).",
+      "tags": [
+        "Clase 17",
+        "Teoría de Sistemas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Diferencian flujo secuencial, simultáneo y circuitos de feedback directo o mediado."
+    },
+    {
+      "id": "34",
+      "concept": "Criterios para Seleccionar la Estructura de un Sistema (Emery)",
+      "definition": "Se busca: 1) Menor número y complejidad de subsistemas, 2) Eficacia de la comunicación, 3) Menor fragmentación, 4) Menor número de canales de comunicación (ej. base de datos común) y 5) Agrupar tareas complementarias.",
+      "tags": [
+        "Clase 15",
+        "Teoría de Sistemas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Las actividades muy relacionadas deben quedar jerárquicamente próximas; las de interacción débil, distantes."
+    },
+    {
+      "id": "35",
+      "concept": "Complementariedad de Tareas (Emery, 1969)",
+      "definition": "Dos o más tareas son complementarias cuando se logra mayor eficacia al efectuarlas juntas que separadas, lo cual puede surgir también de la necesidad de compartir recursos comunes y escasos.",
+      "tags": [
+        "Clase 15",
+        "Teoría de Sistemas"
+      ],
+      "image": null,
+      "imagePosition": "back",
+      "hint": "Es uno de los criterios clave para decidir qué tareas agrupar dentro de un mismo subsistema."
+    }
+  ]
+}
